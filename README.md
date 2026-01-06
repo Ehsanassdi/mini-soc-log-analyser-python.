@@ -1,6 +1,6 @@
 # Mini SOC Log Analyser 🛡️
 
-A Python-based mini Security Operations Center (SOC) log analyzer that parses authentication logs and generates structured reports in multiple formats.
+A Python-based mini Security Operations Center (SOC) log analyser that parses authentication logs and generates structured reports in multiple formats.
 
 This project is designed as a **portfolio-ready cybersecurity project** to demonstrate log parsing, defensive programming, and report generation.
 
