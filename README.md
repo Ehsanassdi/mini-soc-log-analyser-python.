@@ -23,20 +23,23 @@ This project is designed as a **portfolio-ready cybersecurity project** to demon
 
 ## 📁 Project Structure
 
+```
 mini-soc-log-analyser-python/
 ├── data/
-│ └── auth.log
+│   └── auth.log
 ├── src/
-│ ├── main.py
-│ ├── parser.py
-│ ├── reporter.py
-│ └── utils.py
+│   ├── main.py
+│   ├── parser.py
+│   ├── reporter.py
+│   └── utils.py
 ├── output/
-│ ├── report.txt
-│ ├── report.csv
-│ └── report.json
+│   ├── report.txt
+│   ├── report.csv
+│   └── report.json
 ├── .gitignore
 └── README.md
+```
+
 
 
 ---
